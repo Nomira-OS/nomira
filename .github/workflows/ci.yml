@@ -32,7 +32,7 @@ jobs:
     timeout-minutes: 20
     env:
       # renovate: datasource=docker depName=moby/buildkit
-      BUILDKIT_VERSION: v0.35.1
+      BUILDKIT_VERSION: v0.35.2
       # renovate: datasource=docker depName=registry
       REGISTRY_VERSION: 3.1.4
     steps:
